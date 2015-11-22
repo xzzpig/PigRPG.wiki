@@ -1,6 +1,6 @@
 ### 好友系统
 ***
-* 说明:使用命令打开玩家[好友列表]
+* 说明:使用命令打开玩家[好友列表](https://github.com/xzzpig/PigRPG/wiki/FrendList)
 * 相关命令
     * pr friend list       打开玩家列表
     * pr friend accept     接受好友请求
