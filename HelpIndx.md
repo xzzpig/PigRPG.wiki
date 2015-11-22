@@ -1,7 +1,7 @@
 ### 功能表:
 ***
 * [右键系统](https://github.com/xzzpig/PigRPG/wiki/YJXT)
-* [好友系统](https://github.com/xzzpig/PigRPG/wiki/Frend)
+* [好友系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
 * 交易系统
 * 传送系统
 * 聊天系统
