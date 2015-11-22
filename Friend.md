@@ -8,10 +8,10 @@
     * pr friend del accept 接受好友删除请求
     * pr friend del deny   拒绝好友删除请求
 * 内容
-    * 添加好友:另见[右键菜单]
+    * 添加好友:另见[右键菜单](https://github.com/xzzpig/PigRPG/wiki/YJXT)
     * 箱子
-      * 好友列表
+      * [好友列表](https://github.com/xzzpig/PigRPG/wiki/FrendList)
       * 好友菜单
-        * 显示[好友信息]
+        * 显示[好友信息](https://github.com/xzzpig/PigRPG/wiki/FrendList)
         * 发起[私聊](令见[聊天系统-聊天频道-私聊]
         * 删除好友
