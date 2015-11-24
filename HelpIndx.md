@@ -1,6 +1,6 @@
 ### 功能表:
 ***
-[Help一览](https://github.com/xzzpig/PigRPG/wiki/Help)
+
 * [右键系统](https://github.com/xzzpig/PigRPG/wiki/YJXT)
 * [好友系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
 * [交易系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
