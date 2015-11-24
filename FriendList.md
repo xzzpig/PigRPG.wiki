@@ -11,5 +11,5 @@
 *  `好友菜单` 大小随该玩家好友个数改变
       * 好友菜单
         * 显示 `好友信息` 
-        * 发起 `私聊` (令见[聊天系统-聊天频道-私聊]( https://github.com/xzzpig/PigRPG/wiki/Chat)
+        * 发起 `私聊` (令见[聊天系统-聊天频道-私聊]( https://github.com/xzzpig/PigRPG/wiki/Chat)）
         * 删除好友
