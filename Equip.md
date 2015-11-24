@@ -23,9 +23,9 @@
         - 内容
           - 武器核心
           - 武器(特)
-          > - 特殊的 `装备类型` 
-          > - 无法附加 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower)
-          > - 其激发的 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower) 由 `武器核心` 提供
+             - 特殊的 `装备类型` 
+               - 无法附加 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower)
+               - 其激发的 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower) 由 `武器核心` 提供
           - 头盔
           - 护甲
           - 护腿
@@ -33,7 +33,7 @@
           - 首饰
           - 项链
           - 消耗品
-            > 该 `装备类型` 右键使用其 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower) ，使用1次消失
+            - 该 `装备类型` 右键使用其 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower) ，使用1次消失
       - 子类型
         - 说明
           - 可在配置中设置上述类型的 `子类型` 
@@ -45,20 +45,23 @@
         - 内容
           - 格式:参照已生成文件
           - show:是否在 `装备栏` 中显示
-            >选用 [ `true` | `false` ]
+            - 选用 [ `true` | `false` ]
           - parent:成为该类型的 `子类型` 
-            > 只有 `show` 为 `false` 时才会成立
+            - 只有 `show` 为 `false` 时才会成立
           - typeid:在 `装备栏` 中显示的物品的ID
           - 注:上述的基本 `装备类型` 在配置中无法更改
     - 装备品质
       - 说明:无特殊效果，不同 `装备品质` 物品名称颜色不同
       - 内容
-        - 粗糙[灰色7]
-        - 普通[白色f ] 默认
-        - 优秀[绿色a]
-        - 稀有[紫色5]
-        - 史诗[粉色d]
-        - 传说[金色6]
+
+|品质|颜色|
+|:---:|:---:|
+|粗糙|灰色7|
+|普通(默认)|白色f|
+|优秀|绿色a|
+|稀有|紫色5|
+|史诗|粉色d|
+|传说|金色6|
     - [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower)
 - 相关命令
   - pr equip open 	 打开 `装备栏` 
