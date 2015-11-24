@@ -1,3 +1,5 @@
+# [全部帮助](https://github.com/xzzpig/PigRPG/wiki/Help)
+***
 ### 功能表:
 ***
 
