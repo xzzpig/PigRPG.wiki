@@ -62,6 +62,7 @@
 |稀有|紫色5|
 |史诗|粉色d|
 |传说|金色6|
+
     - [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower)
 - 相关命令
   - pr equip open 	 打开 `装备栏` 
