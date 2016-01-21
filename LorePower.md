@@ -11,3 +11,14 @@
 | Effect 	| 粒子效果 	| effect: [文本_粒子效果] 	| 是 			| effect可用/pr list effect 获取 |
 | Fireball 	| 发射火焰弹 | amount: [整数_发射数目] 	| 否 			| 默认1 				|
 |			|			| range: [整数_发射几率] 		| 否 			| 默认100,无需加% 		|
+| Flame 	| 点燃目标 	| target: [point/self] 		| 否 			| 默认target,point:准星指向的生物,self:自己 |
+|			|			| time: [整数_点燃时间] 		| 是 			| 单位:毫秒 				|
+|			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
+|			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+| Knockup 	| 击飞 		| power: [整数_力度] 		| 是 			||
+|			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
+|			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+| Lightning | 落雷 		| target: [point/self] 		| 否 			| 默认target,point:准星指向的生物,self:自己 |
+|			|			| chance: [整数_落雷几率] 	| 否 			| 默认100 				|
+|			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+
