@@ -63,7 +63,7 @@
 |史诗|粉色d|
 |传说|金色6|
 
-- [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower)
+- [装备效果](https://github.com/xzzpig/PigRPG/wiki/LorePower)
 - 相关命令
   - pr equip open 	 打开 `装备栏` 
   - pr equip change 将手中物品变成 `装备` 
