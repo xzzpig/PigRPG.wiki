@@ -15,10 +15,15 @@
 |			|			| time: [整数_点燃时间] 		| 是 			| 单位:毫秒 				|
 |			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
-| Knockup 	| 击飞 		| power: [整数_力度] 		| 是 			||
+| Knockup 	| 击飞 		| power: [整数_力度] 		| 是 			|						|
 |			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
-| Lightning | 落雷 		| target: [point/self] 		| 否 			| 默认target,point:准星指向的生物,self:自己 |
+| Lightning | 落雷 		| target: [point/self] 		| 否 			| 默认point,point:准星指向的生物,self:自己 |
 |			|			| chance: [整数_落雷几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+| Potion 	| 药水效果 	| target: [point/self] 		| 否 			| 默认self 				|
+|			|			| time: [整数_效果时间] 		| 是 			| 单位:毫秒 				|
+|			|			| level: [整数_效果等级] 		| 是 			|						|
+|			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
+|			|			| distance: [整数_point距离]	| 否 			| 默认10 				|
 
