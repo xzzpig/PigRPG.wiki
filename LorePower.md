@@ -24,6 +24,13 @@
 | Potion 	| 药水效果 	| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| time: [整数_效果时间] 		| 是 			| 单位:毫秒 				|
 |			|			| level: [整数_效果等级] 		| 是 			|						|
-|			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
+|			|			| chance: [整数_几率] 		| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10 				|
+| Rumble 	| 击飞 		| power: [整数_力度] 		| 是 			|						|
+|			|			| distance: [整数_距离] 		| 否 			| 默认10 				|
+|			|			| chance: [整数_几率] 		| 否 			| 默认100 				|
+| Sound 	| 播放音效 	| target: [point/self] 		| 否 			| 默认self 				|
+|			|			| sound: [文本_音效] 		| 是 			| 可用/pr list sound 获取 |
+|			|			| distance: [整数_point距离]	| 否 			| 默认10 				|
+| Teleport 	| 传送 		| target: [point/self] 		| 否 			| 默认self 				|
 
