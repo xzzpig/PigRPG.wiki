@@ -8,17 +8,20 @@
 |:----------:|:----------:|:----------:|:----------:|:----------:|
 | Arrow 	| 发射箭矢 	| amount: [整数_发射数目] 	| 否 			| 默认1 				|
 |			|			| range: [整数_发射几率] 		| 否 			| 默认100,无需加% 		|
+| Chance 	| 几率取消效果| message: [文本_消息] 		| 是 			| 效果取消文本 (效果说明:有一点几率取消本次本特殊效果,其他效果不影响) |
+|			|			| chance: [整数_取消几率] 	| 否 			| 默认100,支持计算式 		|
 | Command 	| 执行命令 	| command: [文本_命令] 		| 是 			| 可用 </player/>代替使用玩家ID,无需加/ |
 |			|			| op:[true/false] 			| 否 			| 是否让玩家以op身份执行 	|
 |			|			| temppremission: [文本_权限] | 否 			| 在执行时添加零时权限 	|
 | Consume 	| 使用消耗 	| consume: 0 				| 是 			| 必须添加该参数 			|
 | Cooldown 	| 使用冷却 	| time: [整数_时间] 			| 是 			| time单位:毫秒 			|
-| Damage 	| 发送消息 	| type: [add/set/single]	| 是 			| add:增加伤害,set:设置伤害,single:直接造成单独伤害 |
+| Damage 	| 造成伤害 	| type: [add/set/single]	| 是 			| add:增加伤害,set:设置伤害,single:直接造成单独伤害 |
 |			|			| damage: [整数_伤害] 		| 是 			| 增加/设置/造成 的伤害,可用</damage/>代替原伤害,支持计算式(+-*/) |
 |			|			| range: [整数_范围] 		| 否 			| 默认0,在damage数值基础上取随机伤害范围 |
-|			|			| distance: [整数_point距离]	| 否 			| 默认10,single造成伤害时所指生物最远距离 |
+|			|			| distance: [整数_point距离]	| 否 			| 默认10,single造成伤害次数 |
+|			|			| times: [整数_攻击次数]		| 否 			| 默认1,single造成伤害时所指生物最远距离 |
 | Effect 	| 粒子效果 	| effect: [文本_粒子效果] 	| 是 			| effect可用/pr list effect 获取 |
-| Fireball 	| 发射火焰弹 | amount: [整数_发射数目] 	| 否 			| 默认1 				|
+| Fireball 	| 发射火焰弹  | amount: [整数_发射数目] 	| 否 			| 默认1 				|
 |			|			| range: [整数_发射几率] 		| 否 			| 默认100,无需加% 		|
 | Flame 	| 点燃目标 	| target: [point/self] 		| 否 			| 默认target,point:准星指向的生物,self:自己 |
 |			|			| time: [整数_点燃时间] 		| 是 			| 单位:毫秒 				|
