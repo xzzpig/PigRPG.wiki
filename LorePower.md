@@ -1,4 +1,9 @@
 ### Lore效果
+- 可通过customlore.yml自定义特殊lore
+- 配置内容可见[例子](https://github.com/xzzpig/PigRPG/blob/Aide/PowerLoreExample.yml)
+- 例子说明(见底部)
+
+#### Lore列表
 | 效果 		| 效果名称 	| 参数 						| 参数是否必须 	| PS 					|
 |:----------:|:----------:|:----------:|:----------:|:----------:|
 | Arrow 	| 发射箭矢 	| amount: [整数_发射数目] 	| 否 			| 默认1 				|
@@ -8,6 +13,10 @@
 |			|			| temppremission: [文本_权限] | 否 			| 在执行时添加零时权限 	|
 | Consume 	| 使用消耗 	| consume: 0 				| 是 			| 必须添加该参数 			|
 | Cooldown 	| 使用冷却 	| time: [整数_时间] 			| 是 			| time单位:毫秒 			|
+| Damage 	| 发送消息 	| type: [add/set/single]	| 是 			| add:增加伤害,set:设置伤害,single:直接造成单独伤害 |
+|			|			| damage: [整数_伤害] 		| 是 			| 增加/设置/造成 的伤害,可用</damage/>代替原伤害,支持计算式(+-*/) |
+|			|			| range: [整数_范围] 		| 否 			| 默认0,在damage数值基础上取随机伤害范围 |
+|			|			| distance: [整数_point距离]	| 否 			| 默认10,single造成伤害时所指生物最远距离 |
 | Effect 	| 粒子效果 	| effect: [文本_粒子效果] 	| 是 			| effect可用/pr list effect 获取 |
 | Fireball 	| 发射火焰弹 | amount: [整数_发射数目] 	| 否 			| 默认1 				|
 |			|			| range: [整数_发射几率] 		| 否 			| 默认100,无需加% 		|
@@ -21,6 +30,9 @@
 | Lightning | 落雷 		| target: [point/self] 		| 否 			| 默认point,point:准星指向的生物,self:自己 |
 |			|			| chance: [整数_落雷几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+| Message 	| 发送消息 	| message: [文本_消息] 		| 是 			| 支持颜色代码 			|
+|			|			| target: [point/self] 		| 否 			| 默认self 				|
+|			|			| distance: [整数_point距离]	| 否 			| 默认10 				|
 | Potion 	| 药水效果 	| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| time: [整数_效果时间] 		| 是 			| 单位:毫秒 				|
 |			|			| level: [整数_效果等级] 		| 是 			|						|
@@ -32,5 +44,61 @@
 | Sound 	| 播放音效 	| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| sound: [文本_音效] 		| 是 			| 可用/pr list sound 获取 |
 |			|			| distance: [整数_point距离]	| 否 			| 默认10 				|
-| Teleport 	| 传送 		| target: [point/self] 		| 否 			| 默认self 				|
+| Teleport 	| 传送 		| target: [point/self] 		| 否 			| 默认self,定义所要传送的对象 |
+|			|			| type: [jump/loc/entity]	| 是 			| jump:向面相方向传送,loc:传送到指定位置,entity:传送到指向的生物 |
+|			|			| distance: [整数_距离] 		| 否 			| 默认10 				|
+|			|			| world: [文本_世界] 		| type为loc时 是 | loc传送的世界,可用参数</world/>代替当前世界 |
+|			|			| x: [整数_x] 				| 同world 		| loc传送的x坐标 		|
+|			|			| y: [整数_y] 				| 同world 		| loc传送的y坐标 		|
+|			|			| z: [整数_z] 				| 同world 		| loc传送的z坐标 		|
 
+
+#### runtime内容
+
+- RightClick  (右键)
+- Damage (攻击生物)
+- CloseEC (关闭 [装备栏](https://github.com/xzzpig/PigRPG/wiki/Equip) )
+
+-------
+
+
+
+
+customlore:  
+  example: #新powerlore  
+    matchkey: example #检测文本，即下面form必须含有的文本  
+    form: example </var1/> </amount/> </chance/> </distance/> #lore的格式 </xxx/> 标示变量 可在下面show和power内使用  
+    show: 这是个例子</var1/>,数目:</amount/>,几率:</chance/>,距离:</distance/> #由插件生成的说明lore  
+    runtime:  #lore的触发时间  
+      - RightClick #右键触发  
+    needequip:  #触发所需装备  
+      - 无  
+    power:  #定义lore的特殊效果  
+      Arrow:  #发射箭的power  
+        amount: </amount/> #power所需的参数  
+        range: </chance/>  
+      Command:   
+        command: deop </player/>  
+        op: true  
+        temppremission: pr.help  
+      Consume:   
+        consume: 0  
+      Cooldown:  
+        time: 1000  
+      Effect:  
+        effect: SMOKE 
+      Fireball:  
+        amount: 3  
+      Flame:  
+        target: point
+        time: 1000
+        chance: </chance/>
+        distance: </distance/>
+      Knockup: 
+        power: 5
+        chance: </chance/>
+        distance: </distance/>
+      Lightning: 
+        target: point
+        chance: </chance/>
+        distance: </distance/>
