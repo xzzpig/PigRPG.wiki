@@ -86,19 +86,19 @@ customlore:
       Cooldown:  
         time: 1000  
       Effect:  
-        effect: SMOKE 
+        effect: SMOKE  
       Fireball:  
         amount: 3  
       Flame:  
-        target: point
-        time: 1000
-        chance: </chance/>
-        distance: </distance/>
-      Knockup: 
-        power: 5
-        chance: </chance/>
-        distance: </distance/>
-      Lightning: 
-        target: point
-        chance: </chance/>
-        distance: </distance/>
+        target: point  
+        time: 1000  
+        chance: </chance/>  
+        distance: </distance/>  
+      Knockup:  
+        power: 5  
+        chance: </chance/>  
+        distance: </distance/>  
+      Lightning:  
+        target: point  
+        chance: </chance/>  
+        distance: </distance/>  
