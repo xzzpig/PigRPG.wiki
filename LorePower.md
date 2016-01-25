@@ -20,6 +20,11 @@
 |			|			| range: [整数_范围] 		| 否 			| 默认0,在damage数值基础上取随机伤害范围 |
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,single造成伤害次数 |
 |			|			| times: [整数_攻击次数]		| 否 			| 默认1,single造成伤害时所指生物最远距离 |
+| Defence 	| 防御 		| defence: [整数_伤害]		| 是 			| 增加/设置 防御的数值,可用</defence/>代替原伤害,支持计算式 |
+|			|			| type: [add/set] 			| 是 			| add:增加防御,set:设置防御 |
+|			|			| target: [point/self] 		| 否 			| 默认self 				|
+|			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+| 		 	| 		 	| time: [整数_时间] 			| 否 			| 效果持续时间,默认-1(无限),单位:毫秒 			|
 | Effect 	| 粒子效果 	| effect: [文本_粒子效果] 	| 是 			| effect可用/pr list effect 获取 |
 | Fireball 	| 发射火焰弹  | amount: [整数_发射数目] 	| 否 			| 默认1 				|
 |			|			| range: [整数_发射几率] 		| 否 			| 默认100,无需加% 		|
@@ -27,6 +32,10 @@
 |			|			| time: [整数_点燃时间] 		| 是 			| 单位:毫秒 				|
 |			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+| Health 	| 生命  	| target: [point/self] 		| 否 			| 默认self 				|
+|			|			| type: [max/current] 		| 是 			| max:最大生命值,current:当前生命值 |
+|			|			| type2: [set/add] 			| 是 			|						|
+|			|			| amount: [整数_数值] 		| 否 			| 可用</health/>代替当前生命值,</maxhealth/>代替最大生命值,</damage/>代表当前伤害,支持计算式 |
 | Knockup 	| 击飞 		| power: [整数_力度] 		| 是 			|						|
 |			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
@@ -60,18 +69,19 @@
 
 - RightClick  (右键)
 - Damage (攻击生物)
-- CloseEC (关闭 [装备栏](https://github.com/xzzpig/PigRPG/wiki/Equip) )
-
+- CloseEC (关闭 [装备栏](https://github.com/xzzpig/PigRPG/wiki/Equip)/物品栏 )
+- BeDamage (被生物攻击)
 -------
 
 
-
+#### 配置说明
 
 customlore:  
   example: #新powerlore  
     matchkey: example #检测文本，即下面form必须含有的文本  
     form: example </var1/> </amount/> </chance/> </distance/> #lore的格式 </xxx/> 标示变量 可在下面show和power内使用  
     show: 这是个例子</var1/>,数目:</amount/>,几率:</chance/>,距离:</distance/> #由插件生成的说明lore  
+    level: 0 #选填,默认0,决定lore执行顺序,由小到大排列执行  
     runtime:  #lore的触发时间  
       - RightClick #右键触发  
     needequip:  #触发所需装备  
