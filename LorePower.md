@@ -39,17 +39,21 @@
 | Knockup 	| 击飞 		| power: [整数_力度] 		| 是 			|						|
 |			|			| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+| Level 	| 等级限制 	| level: [整数_等级] 		| 是 			| 可用</level/>代替当前等级,支持计算式 |
+|			|			| type: [less/more/equal] 	| 否 			| 默认less,less:低于限制等级是允许,more:高于,equal:等于 |
 | Lightning | 落雷 		| target: [point/self] 		| 否 			| 默认point,point:准星指向的生物,self:自己 |
 |			|			| chance: [整数_落雷几率] 	| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
-| Message 	| 发送消息 	| message: [文本_消息] 		| 是 			| 支持颜色代码 			|
+| Message 	| 发送消息 	| message: [文本_消息] 		| 是 			| 支持颜色代码,参数(已省略<//>,使用时需添加):id,level,world,loc,health,maxhealth,damage,defence |
 |			|			| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10 				|
 | Potion 	| 药水效果 	| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| time: [整数_效果时间] 		| 是 			| 单位:毫秒 				|
+|			|			| type: [add/remove] 		| 否 			| 默认add,add:增加效果,remove:移除效果 |
 |			|			| level: [整数_效果等级] 		| 是 			|						|
 |			|			| chance: [整数_几率] 		| 否 			| 默认100 				|
 |			|			| distance: [整数_point距离]	| 否 			| 默认10 				|
+| Premission| 使用权限 	| premission: [文本_权限] 	| 是 			| 						|
 | Rumble 	| 击飞 		| power: [整数_力度] 		| 是 			|						|
 |			|			| distance: [整数_距离] 		| 否 			| 默认10 				|
 |			|			| chance: [整数_几率] 		| 否 			| 默认100 				|
