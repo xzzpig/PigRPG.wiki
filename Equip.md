@@ -24,8 +24,8 @@
           - 武器核心
           - 武器(特)
              - 特殊的 `装备类型` 
-               - 无法附加 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower)
-               - 其激发的 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower) 由 `武器核心` 提供
+               - 无法附加 [装备效果](https://github.com/xzzpig/PigRPG/wiki/LorePower )
+               - 其激发的 [装备效果](https://github.com/xzzpig/PigRPG/wiki/LorePower ) 由 `武器核心` 提供
           - 头盔
           - 护甲
           - 护腿
@@ -33,7 +33,7 @@
           - 首饰
           - 项链
           - 消耗品
-            - 该 `装备类型` 右键使用其 [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower) ，使用1次消失
+            - 该 `装备类型` 右键使用其 [装备效果](https://github.com/xzzpig/PigRPG/wiki/LorePower ) ，使用1次消失
       - 子类型
         - 说明
           - 可在配置中设置上述类型的 `子类型` 

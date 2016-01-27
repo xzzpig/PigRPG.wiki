@@ -13,6 +13,11 @@
 | Command 	| 执行命令 	| RightClick 	| command: [文本_命令] 		| 是 			| 可用 </player/>代替使用玩家ID,无需加/ |
 |			|			| Damage,BeDamage | op:[true/false] 		| 否 			| 是否让玩家以op身份执行 	|
 |			|			| CloseEC 		| temppremission: [文本_权限] | 否 			| 在执行时添加零时权限 	|
+| Condition | 限制条件 	| 所有 			| left: [条件1] 			| 是 			| 可用参数:见下 `条件参数` ,data为int时支持计算式(效果说明:条件成立时允许执行后续效果) |
+|			|			|				| right: [条件2] 			| 是 			| 同上 	|
+|			|			|				| type: [equal/unequal/less/more] | 否 		| 默认equal,equal:等于,unequal:不等于,less:小于,more:大于 |
+|			|			|				| data [str/int] 			| 否 			| 默认str,str:文本,int:整数 |
+|			|			|				| message: [文本_禁止文本] 	| 是 			| 条件不成立时所发文本 	|
 | Consume 	| 使用消耗 	| Damge,RightClick,BeDamage | consume: 0 	| 是 			| 必须添加该参数 			|
 | Cooldown 	| 使用冷却 	| 所有 			| time: [整数_时间] 			| 是 			| time单位:毫秒 			|
 | Damage 	| 造成伤害 	| Damage 		| type: [add/set/single/max]| 是 			| add:增加伤害,set:设置伤害,single:直接造成单独伤害,max最大伤害 |
@@ -44,7 +49,7 @@
 | Lightning | 落雷 		| RightClick 	| target: [point/self] 		| 否 			| 默认point,point:准星指向的生物,self:自己 |
 |			|			| Damage 		| chance: [整数_落雷几率] 	| 否 			| 默认100 				|
 |			|			|				| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
-| Message 	| 发送消息 	| Damage,Killed | message: [文本_消息] 	| 是 			| 支持颜色代码,参数(已省略<//>,使用时需添加):id,level,world,loc,health,maxhealth,damage,defence |
+| Message 	| 发送消息 	| Damage,Killed | message: [文本_消息] 		| 是 			| 支持颜色代码,参数(已省略<//>,使用时需添加):id,level,world,loc,health,maxhealth,damage,defence |
 |			|			| CloseEC 		| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| RightClick	| distance: [整数_point距离]	| 否 			| 默认10 				|
 | Potion 	| 药水效果 	| Damage 		| target: [point/self] 		| 否 			| 默认self 				|
@@ -75,6 +80,33 @@
 - Damage (攻击生物)
 - CloseEC (关闭 [装备栏](https://github.com/xzzpig/PigRPG/wiki/Equip)/物品栏 )
 - BeDamage (被生物攻击)
+
+#### 条件参数
+
+- 参数已省略<//>
+- Boolean有true和false，可当str使用
+
+| 参数 | 名称 | 返回 |
+|:----------:|:----------:|:----------:|
+| world | 世界 | str |
+| loc | 坐标 | str |
+| x | x坐标 | int |
+| y | y坐标 | int |
+| z | z坐标 | int |
+| maxhealth | 最大HP | int |
+| currenthealth | 当前HP | int |
+| name | 玩家ID | str |
+| type | 生物类型 | str |
+| fly | 允许飞行 | Boolean |
+| exp | 经验值 | int |
+| handid | 手中物品ID | int |
+| level | 玩家等级 | int |
+| gamemode | 游戏模式 | str |
+| chatchannel | 聊天频道 | str |
+| money | 金钱 | int |
+| op | 是否op | Boolean |
+| sneak | 是否潜行 | Boolean |
+
 -------
 
 
