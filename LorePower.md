@@ -12,7 +12,7 @@
 |			|			|				| chance: [整数_取消几率] 	| 否 			| 默认100,支持计算式 		|
 | Command 	| 执行命令 	| RightClick 	| command: [文本_命令] 		| 是 			| 可用 </player/>代替使用玩家ID,无需加/ |
 |			|			| Damage,BeDamage | op:[true/false] 		| 否 			| 是否让玩家以op身份执行 	|
-|			|			| CloseEC 		| temppremission: [文本_权限] | 否 			| 在执行时添加零时权限 	|
+|			|			| CloseEC 		| temppremission: [文本_权限] | 否 			| 在执行时添加临时权限 	|
 | Condition | 限制条件 	| 所有 			| left: [条件1] 			| 是 			| 可用参数:见下 `条件参数` ,data为int时支持计算式(效果说明:条件成立时允许执行后续效果) |
 |			|			|				| right: [条件2] 			| 是 			| 同上 	|
 |			|			|				| type: [equal/unequal/less/more] | 否 		| 默认equal,equal:等于,unequal:不等于,less:小于,more:大于 |
@@ -49,9 +49,13 @@
 | Lightning | 落雷 		| RightClick 	| target: [point/self] 		| 否 			| 默认point,point:准星指向的生物,self:自己 |
 |			|			| Damage 		| chance: [整数_落雷几率] 	| 否 			| 默认100 				|
 |			|			|				| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
-| Message 	| 发送消息 	| Damage,Killed | message: [文本_消息] 		| 是 			| 支持颜色代码,参数(已省略<//>,使用时需添加):id,level,world,loc,health,maxhealth,damage,defence |
+| Message 	| 发送消息 	| Damage,Killed | message: [文本_消息] 		| 是 			| 支持颜色代码,可用参数:见下 `条件参数` |
 |			|			| CloseEC 		| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| RightClick	| distance: [整数_point距离]	| 否 			| 默认10 				|
+| Money 	| 游戏币 	| Damage 		| amount:[整数_数目] 		| 是 			| 可用</money/>代替原金钱数,支持计算式(效果说明:需要iConomy插件) |
+|			|			| RightClick	| type:[add/reduce/set/take/has] | 是 		| 默认has,add:增加金钱,reduce:减少,set:设置,take:取走,has:是否拥有(take和has返回否时将禁止这条lore执行) |
+|			|			| Killed 		| target: [self/other] 		| 否 			| 默认self,self:自己,other:被攻击者(Damage)/自己(RightClick)/攻击者(BeDamage) |
+|			|			| BeDamage 		| message: [文本_消息] 		| 是 			| take/has否时所发给玩家文本 |
 | Potion 	| 药水效果 	| Damage 		| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| RightClick 	| time: [整数_效果时间] 		| 是 			| 单位:毫秒 				|
 |			|			| CloseEC 		| type: [add/remove] 		| 否 			| 默认add,add:增加效果,remove:移除效果 |
