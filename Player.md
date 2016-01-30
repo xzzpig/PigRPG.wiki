@@ -11,4 +11,9 @@
     - 魔攻
     - 魔防
 - [装备系统](https://github.com/xzzpig/PigRPG/wiki/Equip)
+- 称号系统
+  - 使用 [装备](https://github.com/xzzpig/PigRPG/wiki/Equip)( `称号` )实现
+    - 称号名称为装备的名称
+  - 使用 [装备效果](https://github.com/xzzpig/PigRPG/wiki/LorePower )( `Prefix` )实现
+    - 称号名称为 `效果参数` </prefix/>
 -  ~~技能~~ 

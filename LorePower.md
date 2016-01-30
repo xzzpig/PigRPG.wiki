@@ -1,9 +1,10 @@
 ### Lore效果
 - 可通过customlore.yml自定义特殊lore
 - 配置内容可见[例子](https://github.com/xzzpig/PigRPG/blob/Aide/PowerLoreExample.yml)
-- 例子说明(见底部)
+-  `例子说明` (见底部)
+- 若同个 `装备效果` 中要同个 `效果` ，可再效果后加上 _xxx(可见 `例子说明` )
 
-#### Lore列表
+#### Lore `效果` 列表
 | 效果 		| 效果名称 	| 可用runtime | 参数 						| 参数是否必须 	| PS 					|
 |:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 | Arrow 	| 发射箭矢 	| Damage 		| amount: [整数_发射数目] 	| 否 			| 默认1 				|
@@ -30,17 +31,17 @@
 |			|			|				| target: [point/self] 		| 否 			| 默认self 				|
 |			|			|				| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
 | 		 	| 		 	|				| time: [整数_时间] 			| 否 			| 效果持续时间,默认-1(无限),单位:毫秒 			|
-| Effect 	| 粒子效果 	| RightClick,Damge,CloseEC | effect: [文本_粒子效果] | 是 	| effect可用/pr list effect 获取 |
-| Fireball 	| 发射火焰弹  | Damage 		| amount: [整数_发射数目] 	| 否 			| 默认1 				|
+| Effect 	| 粒子效果 	| RightClick,Damage,BeDamahe,CloseEC | effect: [文本_粒子效果]| 是 	| effect可用/pr list effect 获取 |
+| Fireball 	| 火焰弹  	| Damage 		| amount: [整数_发射数目] 	| 否 			| 默认1 				|
 |			|			| RightClick 	| range: [整数_发射几率] 		| 否 			| 默认100,无需加% 		|
 | Flame 	| 点燃目标 	| RightClick 	| target: [point/self] 		| 否 			| 默认target,point:准星指向的生物,self:自己 |
 |			|			| Damage 		| time: [整数_点燃时间] 		| 是 			| 单位:毫秒 				|
 |			|			| CloseEC 		| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
-|			|			|				| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
+|			|			| BeDamage 		| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
 | Health 	| 生命  	| RightClick 	| target: [point/self] 		| 否 			| 默认self 				|
 |			|			| Damage 		| type: [max/current] 		| 是 			| max:最大生命值,current:当前生命值 |
 |			|			| CloseEC 		| type2: [set/add] 			| 是 			|						|
-|			|			|				| amount: [整数_数值] 		| 否 			| 可用</health/>代替当前生命值,</maxhealth/>代替最大生命值,</damage/>代表当前伤害,支持计算式 |
+|			|			| BeDamage 		| amount: [整数_数值] 		| 否 			| 可用</health/>代替当前生命值,</maxhealth/>代替最大生命值,</damage/>代表当前伤害,支持计算式 |
 | Knockup 	| 击飞 		| RightClick 	| power: [整数_力度] 		| 是 			|						|
 |			|			| Damage 		| chance: [整数_点燃几率] 	| 否 			| 默认100 				|
 |			|			|				| distance: [整数_point距离]	| 否 			| 默认10,point生物最远距离 |
@@ -62,6 +63,7 @@
 |			|			| BeDamage 		| level: [整数_效果等级] 		| 是 			|						|
 |			|			|				| chance: [整数_几率] 		| 否 			| 默认100 				|
 |			|			|				| distance: [整数_point距离]	| 否 			| 默认10 				|
+| Prefix 	| 称号 		| CloseEC 		| prefix: [文本_称号] 		| 是 			|						|
 | Premission| 使用权限 	| 所有			| premission: [文本_权限] 	| 是 			| 						|
 | Rumble 	| 击飞 		| Damage 		| power: [整数_力度] 		| 是 			|						|
 |			|			| RightClick 	| distance: [整数_距离] 		| 否 			| 默认10 				|
@@ -132,6 +134,10 @@ customlore:
         range: </chance/>  
       Command:   
         command: deop </player/>  
+        op: true  
+        temppremission: pr.help  
+      Command_2:#重复使用后面加编号   
+        command: op </player/>  
         op: true  
         temppremission: pr.help  
       Consume:   
