@@ -8,7 +8,7 @@
 * [交易系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
 * [传送系统](https://github.com/xzzpig/PigRPG/wiki/Teleport)
 * [聊天系统](https://github.com/xzzpig/PigRPG/wiki/Chat)
-* 组队系统
+* [组队系统]( https://github.com/xzzpig/PigRPG/wiki/Team )
 * 阵营系统
 * 悬赏系统
 * [玩家系统](https://github.com/xzzpig/PigRPG/wiki/Player)

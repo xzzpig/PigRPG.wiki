@@ -88,7 +88,7 @@
   - 频道内容:
     - 全体
     - 世界
-    - 队伍
+    -  ~~队伍~~ 
     - 好友
     - 私聊
       > 在聊天栏中以 **@`玩家` ** 开头发起与该玩家的 `私聊` ( **非命令** )
@@ -110,7 +110,14 @@
   -  `pr`   `chat`   `broad`  [公告] 用Boss血条发送广播
     > 空格用 _ 替代
 
-###  ~~组队系统~~ 
+### 组队系统
+- 组队
+  - 说明:玩家组队
+  - 通过玩家[右键菜单](https://github.com/xzzpig/PigRPG/wiki/YJXT)发起邀请/申请
+  - 相关命令
+    -  `pr`   `team`   `accept`  接受组队请求
+    -  `pr`   `team`   `deny`     拒绝组队请求
+    -  `pr`   `team`   `list`         列出所在队伍所有队友
 ###  ~~阵营系统~~ 
 ###  ~~悬赏系统~~ 
 
@@ -189,7 +196,7 @@
 |传说|金色6|
 
 
-   - [装备效果](https://github.com/xzzpig/PigRPG/wiki/EquipPower)
+   - [装备效果](https://github.com/xzzpig/PigRPG/wiki/LorePower)
 
 - 相关命令
   - pr equip open 	 打开 `装备栏` 
