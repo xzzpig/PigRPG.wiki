@@ -16,4 +16,8 @@
     - 称号名称为装备的名称
   - 使用 [装备效果](https://github.com/xzzpig/PigRPG/wiki/LorePower )( `Prefix` )实现
     - 称号名称为 `效果参数` </prefix/>
+- RPG等级
+  - 经验获取模式
+    - normal:获取全部杀怪获得的经验
+    - single:单独设置杀死生物所造成的经验,设置后重启会自动生成
 -  ~~技能~~ 
