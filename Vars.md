@@ -23,3 +23,16 @@
 | mdefence | 魔法防御 | 是 | 是 |  |
 | mp | MP | 是 | 是 |  |
 | lastdamage | 上次伤害 | 是 | 是 |  |
+| fly | 是否允许飞行 | 是 | 否 |  |
+| exp | 经验 | 是 | 否 |  |
+| handid | 手中物品id | 是 | 否 |  |
+| gamemode | 游戏模式 | 是 | 否 |  |
+| chatchannel | 聊天频道 | 是 | 否 |  |
+| money | 游戏币 | 是 | 否 |  |
+| op | 是否为op | 是 | 否 |  |
+| sneak | 是否潜行 | 是 | 否 |  |
+| rpgexp | RPG经验 | 是 | 否 |  |
+| rpglevel | RPG等级 | 是 | 否 |  |
+| hunger | 饥饿度 | 是 | 否 |  |
+| rpgclass | 职业 | 是 | 否 |  |
+| rpgclassname | 职业名称 | 是 | 否 |  |
