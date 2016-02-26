@@ -20,4 +20,12 @@
   - 经验获取模式
     - normal:获取全部杀怪获得的经验
     - single:单独设置杀死生物所造成的经验,设置后重启会自动生成
+- 计分板系统
+  - 在 `score.yml` 中配置
+  - 可使用自定义参数
+  - eg.  
+scores:  
+__HP: "&4&l< /currenthealth/>/</maxhealth/>"  
+__EXP: "&3< /exp/>|</rpgexp/>"  
+__Level: "&3< /level/>|</rpglevel/>"  
 -  ~~技能~~ 
