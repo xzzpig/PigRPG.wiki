@@ -22,7 +22,7 @@
     - single:单独设置杀死生物所造成的经验,设置后重启会自动生成
 - 计分板系统
   - 在 `score.yml` 中配置
-  - 可使用自定义参数
+  - 可使用[自定义参数](https://github.com/xzzpig/PigRPG/wiki/Vars)
   - eg.  
 scores:  
 __HP: "&4&l< /currenthealth/>/</maxhealth/>"  
