@@ -12,8 +12,8 @@
 * 阵营系统
 * 悬赏系统
 * [玩家系统](https://github.com/xzzpig/PigRPG/wiki/Player)
-* 生物强化系统
-* 野外地图系统
+* [自定义怪物系统](https://github.com/xzzpig/PigRPG/wiki/RPG)
+* [野外地图系统](https://github.com/xzzpig/PigRPG/wiki/RPG)
 * 随机副本系统
 
 ***
