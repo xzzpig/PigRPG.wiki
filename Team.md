@@ -3,7 +3,10 @@
 - 组队
   - 说明:玩家组队
   - 通过玩家[右键菜单](https://github.com/xzzpig/PigRPG/wiki/YJXT)发起邀请/申请
+  - 组队后计分板自动添加队员ID及HP
+  - 同队伍在一定范围内可分享到RPG经验(可在`skillconfig.yml`中配置)
   - 相关命令
     -  `pr`   `team`   `accept`  接受组队请求
-    -  `pr`   `team`   `deny`     拒绝组队请求
-    -  `pr`   `team`   `list`         列出所在队伍所有队友
+    -  `pr`   `team`   `deny`    拒绝组队请求
+    -  `pr`   `team`   `list`    列出所在队伍所有队友
+    -  `pr`   `team`   `leave`   离开队伍
