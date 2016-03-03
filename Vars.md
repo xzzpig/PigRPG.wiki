@@ -10,6 +10,7 @@
 | z | 所在位置的z坐标 | 是 | 是 |  |
 | maxhealth | 最大HP | 是 | 是 |  |
 | currenthealth | 当前HP | 是 | 是 |  |
+| precenthealth | HP百分比 | 是 | 是 | 最大100 |
 | name | 生物名称 | 是 | 是 |  |
 | type | 生物类型 | 是 | 是 |  |
 | online | 在线玩家数 | 是 | 是 |  |
