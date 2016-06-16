@@ -3,7 +3,7 @@
 ### 功能表:
 ***
 
-* [右键系统](https://github.com/xzzpig/PigRPG/wiki/YJXT)
+* [右键系统](https://github.com/xzzpig/PigRPG/wiki/RCList)
 * [好友系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
 * [交易系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
 * [传送系统](https://github.com/xzzpig/PigRPG/wiki/Teleport)
