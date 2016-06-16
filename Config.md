@@ -1,0 +1,17 @@
+###Config.yml文件说明
+######注意:请不要直接复制，由于显示问题，这里的＜、／、／、＞等符号为全角符号
+***
+pigrpg:  
+　　enable:`选择启用的系统`  
+　　　　RCList: true`右键菜单`  
+　　playerinfo:`设置显示的玩家信息(如在右键菜单中)`  
+　　　　type: auto`可选 auto -插件自动生成;custom -自定义`  
+　　　　custom:`自定义玩家信息,变量可在页面`[Vars](https://github.com/xzzpig/PigRPG/wiki/Vars)`中查询`  
+　　　　- 名称:＜／id／＞  
+　　　　- 位置:＜／world／＞(＜／x／＞,＜／y／＞,＜／z／＞)  
+　　　　- 等级:＜／level／＞  
+　　　　- OP:＜／op／＞  
+　　　　- 允许飞行:＜／fly／＞  
+***
+
+***
