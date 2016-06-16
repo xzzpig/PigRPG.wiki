@@ -4,6 +4,8 @@
 pigrpg:  
 　　enable:`选择启用的系统`  
 　　　　RCList: true`右键菜单`  
+　　rclist:`右键菜单设置`  
+　　　　cancel: true`右键时是否取消其他动作(如 丢鸡蛋)`  
 　　playerinfo:`设置显示的玩家信息(如在右键菜单中)`  
 　　　　type: auto`可选 auto -插件自动生成;custom -自定义`  
 　　　　custom:`自定义玩家信息,变量可在页面`[Vars](https://github.com/xzzpig/PigRPG/wiki/Vars)`中查询`  
