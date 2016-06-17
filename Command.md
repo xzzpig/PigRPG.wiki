@@ -9,6 +9,11 @@
   - `pr` `friend` `del` `deny` _拒绝好友删除请求_ **pigrpg.command.friend.other**
 - `pr` `friend` `accept` _接受好友请求_ **pigrpg.command.friend.other**
 - `pr` `friend` `deny` _拒绝好友请求_ **pigrpg.command.friend.other**
+
 #### 交易系统:`pr` `trade` **`pigrpg.command.trade`**
 - `pr` `trade` `accept` _接受交易请求_ **pigrpg.command.trade**
 - `pr` `trade` `deny` _拒绝交易请求_ **pigrpg.command.trade**
+
+#### 拍卖系统:`pr` `sale` **`pigrpg.command.sale.*`**
+- `pr` `sale` `list` _打开拍卖行_ **pigrpg.command.sale.list**
+- `pr` `sale` `sell` _ 出售手中物品到拍卖行_ **pigrpg.command.sale.sell**
