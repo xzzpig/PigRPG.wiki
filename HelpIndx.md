@@ -17,3 +17,4 @@
 * 随机副本系统
 
 ***
+* [命令帮助](https://github.com/xzzpig/PigRPG/wiki/Command)
