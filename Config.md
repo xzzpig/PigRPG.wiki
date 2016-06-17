@@ -7,6 +7,7 @@ pigrpg:
 　　　　RCList: true`右键菜单`  
 　　　　Friend: true`好友系统`
 　　　　Trade: true`玩家交易系统`
+　　　　Sale: true`拍卖行系统`
 　　rclist:`右键菜单设置`  
 　　　　cancel: true`右键时是否取消其他动作(如 丢鸡蛋)`  
 　　playerinfo:`设置显示的玩家信息(如在右键菜单中)`  
