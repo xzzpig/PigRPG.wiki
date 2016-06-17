@@ -5,7 +5,7 @@
 
 * [右键系统](https://github.com/xzzpig/PigRPG/wiki/RCList)
 * [好友系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
-* [交易系统](https://github.com/xzzpig/PigRPG/wiki/Friend)
+* [交易系统](https://github.com/xzzpig/PigRPG/wiki/Trade)
 * [传送系统](https://github.com/xzzpig/PigRPG/wiki/Teleport)
 * [聊天系统](https://github.com/xzzpig/PigRPG/wiki/Chat)
 * [组队系统]( https://github.com/xzzpig/PigRPG/wiki/Team )
