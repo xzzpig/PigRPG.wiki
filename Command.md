@@ -1,7 +1,7 @@
 ### 命令帮助
 
 ***
-####总命令:`PigRPG` **`pigrpg.command.*`**
+#### 总命令:`PigRPG` **`pigrpg.command.*`**
 #### 好友系统:`pr``friend` **`pigrpg.command.friend.*`**
 - `pr` `friend` `list` _打开好友列表_ **pigrpg.command.friend.list**
 - `pr` `friend` `del` _处理好友删除请求_ **pigrpg.command.friend.other**
@@ -9,3 +9,6 @@
   - `pr` `friend` `del` `deny` _拒绝好友删除请求_ **pigrpg.command.friend.other**
 - `pr` `friend` `accept` _接受好友请求_ **pigrpg.command.friend.other**
 - `pr` `friend` `deny` _拒绝好友请求_ **pigrpg.command.friend.other**
+#### 交易系统:`pr` `trade` **`pigrpg.command.trade`**
+- `pr` `trade` `accept` _接受交易请求_ **pigrpg.command.trade**
+- `pr` `trade` `deny` _拒绝交易请求_ **pigrpg.command.trade**
