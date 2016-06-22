@@ -17,3 +17,7 @@
 #### 拍卖系统:`pr` `sale` **`pigrpg.command.sale.*`**
 - `pr` `sale` `list` _打开拍卖行_ **pigrpg.command.sale.list**
 - `pr` `sale` `sell` _ 出售手中物品到拍卖行_ **pigrpg.command.sale.sell**
+
+#### 传送系统:`pr` `tel` **`pigrpg.command.teleport.*`**
+- `pr` `tel` `list` _打开传送列表_ **pigrpg.command.teleport.list**
+- `pr` `tel` `setwarp` _ 设置warp_ **pigrpg.command.teleport.setwarp**
