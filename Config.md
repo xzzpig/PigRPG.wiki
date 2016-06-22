@@ -8,6 +8,7 @@ pigrpg:
 　　　　Friend: true`好友系统`  
 　　　　Trade: true`玩家交易系统`  
 　　　　Sale: true`拍卖行系统`  
+　　　　Teleport: true`传送系统`  
 　　rclist:`右键菜单设置`  
 　　　　cancel: true`右键时是否取消其他动作(如 丢鸡蛋)`  
 　　playerinfo:`设置显示的玩家信息(如在右键菜单中)`  
@@ -18,6 +19,13 @@ pigrpg:
 　　　　- 等级:＜／level／＞  
 　　　　- OP:＜／op／＞  
 　　　　- 允许飞行:＜／fly／＞  
-***
-
-***
+　　teleport:`传送系统设置`  
+　　　　warp:  
+　　　　　　enable: true`允许warp传送`  
+　　　　friend:`好友传送`  
+　　　　　　enable: true`允许好友传送`  
+　　　　　　overworld: true`允许好友传送跨世界`  
+　　　　　　allworld: true`允许所有世界的好友传送`  
+　　　　　　enableworld:`允许指定世界的好友传送(好友所在世界)`  
+　　　　　　- world  
+　　　　cooldown: 5000`传送冷却时间`  
