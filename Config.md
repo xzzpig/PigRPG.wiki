@@ -9,6 +9,7 @@ pigrpg:
 　　　　Trade: true`玩家交易系统`  
 　　　　Sale: true`拍卖行系统`  
 　　　　Teleport: true`传送系统`  
+　　　　Score: true`计分板系统`  
 　　rclist:`右键菜单设置`  
 　　　　cancel: true`右键时是否取消其他动作(如 丢鸡蛋)`  
 　　playerinfo:`设置显示的玩家信息(如在右键菜单中)`  
@@ -29,3 +30,10 @@ pigrpg:
 　　　　　　enableworld:`允许指定世界的好友传送(好友所在世界)`  
 　　　　　　- world  
 　　　　cooldown: 5000`传送冷却时间`  
+　　score:`计分板系统设置`  
+　　　　autofresh: true`自动刷新计分板`  
+　　　　freshtime: 1000`自动刷新频率(毫秒)`  
+　　　　scores:`计分板内容`  
+　　　　- '&4&lHP:</currenthealth/>/</maxhealth/>'  
+　　　　- '&3Level:</level/>'  
+　　　　- '&3EXP:</exp/>'  
