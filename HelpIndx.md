@@ -11,7 +11,7 @@
 * [组队系统]( https://github.com/xzzpig/PigRPG/wiki/Team )
 * 阵营系统
 * 悬赏系统
-* [玩家系统](https://github.com/xzzpig/PigRPG/wiki/Player)
+* [玩家系统](https://github.com/xzzpig/PigRPG/wiki/Player)[NEW]
 * [自定义怪物系统](https://github.com/xzzpig/PigRPG/wiki/RPG)
 * [野外地图系统](https://github.com/xzzpig/PigRPG/wiki/RPG)
 * 随机副本系统
