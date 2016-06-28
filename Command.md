@@ -21,3 +21,6 @@
 #### 传送系统:`pr` `tel` **`pigrpg.command.teleport.*`**
 - `pr` `tel` `list` _打开传送列表_ **pigrpg.command.teleport.list**
 - `pr` `tel` `setwarp` _ 设置warp_ **pigrpg.command.teleport.setwarp**
+
+#### 计分板系统:`pr` `score` **`pigrpg.command.score.*`**
+- `pr` `score` `show` _设置是否显示计分板_ **pigrpg.command.score.show.self & pigrpg.command.score.show.other**
