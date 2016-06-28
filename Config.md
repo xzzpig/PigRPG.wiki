@@ -35,6 +35,6 @@ pigrpg:
 　　　　freshtime: 1000`自动刷新频率(毫秒)`  
 　　　　head: §6§l[PigRPG]`计分板标题`  
 　　　　scores:`计分板内容`  
-　　　　- '&4&lHP:</currenthealth/>/</maxhealth/>'  
-　　　　- '&3Level:</level/>'  
-　　　　- '&3EXP:</exp/>'  
+　　　　- '&4&lHP:＜／currenthealth／＞/＜／maxhealth／＞'  
+　　　　- '&3Level:＜／level／＞'  
+　　　　- '&3EXP:＜／exp／＞'  
