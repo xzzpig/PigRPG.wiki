@@ -33,6 +33,7 @@ pigrpg:
 　　score:`计分板系统设置`  
 　　　　autofresh: true`自动刷新计分板`  
 　　　　freshtime: 1000`自动刷新频率(毫秒)`  
+　　　　head: §6§l[PigRPG]`计分板标题`  
 　　　　scores:`计分板内容`  
 　　　　- '&4&lHP:</currenthealth/>/</maxhealth/>'  
 　　　　- '&3Level:</level/>'  
