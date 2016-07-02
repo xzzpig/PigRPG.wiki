@@ -24,3 +24,7 @@
 
 #### 计分板系统:`pr` `score` **`pigrpg.command.score.*`**
 - `pr` `score` `show` _设置是否显示计分板_ **pigrpg.command.score.show.self & pigrpg.command.score.show.other**
+#### 签到系统:`pr` `sign` **`pigrpg.command.sign.*`**
+- `pr` `sign` `signin` _今日签到_ **`pigrpg.command.sign.signin`**
+- `pr` `sign` `list` _打开签到GUI_ **`pigrpg.command.sign.list`**
+- `pr` `sign` `gift` _领取签到奖励_ **`pigrpg.command.sign.gift`**
